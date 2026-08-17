@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mail Sender</title>
+</head>
+<body>
+    <div>
+        <h2>Scheduled Mail Sender</h2>
+        <form id="mailSenderForm">
+            <p>Select Template :</p>
+            <select  id="templateSelect">
+            </select>
+            <p>CSV :</p>
+            <input type="file" id="csvFile" accept=".csv" >
+            <p>Attach :</p>
+            <input type="file" id="attchmentFile" >
+            <p>Attach :</p>
+            <input type="time" id="timeFeild">
+            <button type="reset">Clear</button>
+            <button type="submit" id="csvSubmitBtn">Send Mail</button>
+
+            <p id="outputValue"></p>
+        </form>
+    </div>
+    <script src="../scripts/mail-sender-schedule.js"></script>
+</body>
+</html>

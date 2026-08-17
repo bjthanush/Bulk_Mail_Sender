@@ -1,0 +1,12 @@
+h2 {
+    color: navy;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    background-color: rgb(36, 138, 221);
+    padding: 10px 15px; 
+    cursor: pointer;
+}
